@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Beauty Store</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Poppins;
+background:#f9f6f2;
+color:#1f1f1f;
+}
+
+/* announcement */
+
+.announcement{
+background:#111;
+color:white;
+text-align:center;
+padding:10px;
+font-size:14px;
+}
+
+/* navbar */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:white;
+box-shadow:0 2px 10px rgba(0,0,0,0.05);
+}
+
+.logo{
+font-family:"Playfair Display";
+font-size:26px;
+font-weight:bold;
+}
+
+.nav-links{
+display:flex;
+gap:25px;
+}
+
+.nav-links a{
+text-decoration:none;
+color:#333;
+font-weight:500;
+}
+
+.nav-icons{
+display:flex;
+gap:15px;
+}
+
+/* hero */
+
+.hero{
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:80px 8%;
+}
+
+.hero-text{
+max-width:500px;
+}
+
+.hero h1{
+font-family:"Playfair Display";
+font-size:48px;
+margin-bottom:20px;
+}
+
+.hero p{
+margin-bottom:25px;
+}
+
+.hero button{
+padding:12px 25px;
+border:none;
+background:#111;
+color:white;
+cursor:pointer;
+}
+
+.hero img{
+width:500px;
+border-radius:10px;
+}
+
+/* categories */
+
+.categories{
+padding:60px 8%;
+}
+
+.section-title{
+font-family:"Playfair Display";
+font-size:32px;
+margin-bottom:30px;
+text-align:center;
+}
+
+.category-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+}
+
+.category-card{
+background:white;
+padding:40px;
+text-align:center;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.05);
+}
+
+/* products */
+
+.products{
+padding:60px 8%;
+}
+
+.product-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+}
+
+.product-card{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.05);
+}
+
+.product-card img{
+width:100%;
+}
+
+.product-title{
+margin:10px 0;
+}
+
+.price{
+font-weight:bold;
+}
+
+/* testimonial */
+
+.testimonials{
+padding:70px 8%;
+background:white;
+text-align:center;
+}
+
+.testimonial{
+max-width:600px;
+margin:auto;
+font-style:italic;
+}
+
+/* newsletter */
+
+.newsletter{
+padding:70px 8%;
+text-align:center;
+}
+
+.newsletter input{
+padding:12px;
+width:250px;
+}
+
+.newsletter button{
+padding:12px 20px;
+border:none;
+background:#111;
+color:white;
+cursor:pointer;
+}
+
+/* footer */
+
+footer{
+background:#111;
+color:white;
+padding:40px;
+text-align:center;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="announcement">
+Free Shipping on orders over $50
+</div>
+
+<nav class="navbar">
+
+<div class="logo">BeautyCo</div>
+
+<div class="nav-links">
+<a href="#">Shop</a>
+<a href="#">Best Sellers</a>
+<a href="#">New</a>
+<a href="#">Collections</a>
+<a href="#">About</a>
+</div>
+
+<div class="nav-icons">
+🛒 🔍 👤
+</div>
+
+</nav>
+
+<section class="hero">
+
+<div class="hero-text">
+<h1>Beauty that feels effortless</h1>
+<p>Discover premium beauty essentials for your everyday glow.</p>
+<button>Shop Now</button>
+</div>
+
+<img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9">
+
+</section>
+
+<section class="categories">
+
+<h2 class="section-title">Shop Categories</h2>
+
+<div class="category-grid">
+
+<div class="category-card">Face</div>
+<div class="category-card">Eyes</div>
+<div class="category-card">Lips</div>
+<div class="category-card">Skincare</div>
+
+</div>
+
+</section>
+
+<section class="products">
+
+<h2 class="section-title">Best Sellers</h2>
+
+<div class="product-grid">
+
+<div class="product-card">
+<img src="https://images.unsplash.com/photo-1586495777744-4413f21062fa">
+<div class="product-title">Foundation</div>
+<div class="price">$29</div>
+</div>
+
+<div class="product-card">
+<img src="https://images.unsplash.com/photo-1596464716127-f2a82984de30">
+<div class="product-title">Blush</div>
+<div class="price">$19</div>
+</div>
+
+<div class="product-card">
+<img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796">
+<div class="product-title">Lipstick</div>
+<div class="price">$24</div>
+</div>
+
+<div class="product-card">
+<img src="https://images.unsplash.com/photo-1600185365926-3a2ce3cdb9eb">
+<div class="product-title">Mascara</div>
+<div class="price">$18</div>
+</div>
+
+</div>
+
+</section>
+
+<section class="testimonials">
+
+<h2 class="section-title">What Our Customers Say</h2>
+
+<p class="testimonial">
+"This is the best beauty product I’ve ever used. My skin has never looked better!"
+</p>
+
+</section>
+
+<section class="newsletter">
+
+<h2 class="section-title">Join Our Newsletter</h2>
+
+<input placeholder="Enter your email">
+<button>Subscribe</button>
+
+</section>
+
+<footer>
+
+<p>© 2026 BeautyCo. All Rights Reserved.</p>
+
+</footer>
+
+</body>
+</html>
